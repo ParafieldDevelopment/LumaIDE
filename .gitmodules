@@ -1,3 +1,0 @@
-[submodule "extensions/example_extension"]
-	path = extensions/example_extension
-	url = https://github.com/ParafieldDevelopment/LumaExtension-Template.git
