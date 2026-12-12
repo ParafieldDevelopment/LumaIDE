@@ -1,0 +1,10 @@
+productName = "LumaIDE"
+version = "0.1.0"
+identifier = "com.parafieldstudios.lumaide"
+
+[build]
+beforePackagingCommand = "cargo build --release"
+
+[bundle]
+active = true
+targets = "all"

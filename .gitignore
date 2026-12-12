@@ -17,3 +17,7 @@ node_modules/
 
 # Dev-Notes
 .ai/dev-notes.md
+
+# Added by cargo
+
+/target
